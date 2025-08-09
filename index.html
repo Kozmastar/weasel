@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weasel Video Library & Electricals</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>WELCOME TO WEASEL VIDEO LIBRARY & ELECTRICALS</h1>
+            </div>
+            <div class="subheader">
+                <ul>
+                    <li>MOVIES</li>
+                    <li>MUSIC</li>
+                    <li>PHONES</li>
+                    <li>PHONE ACCESSORIES</li>
+                    <li>PHONE FLASHING</li>
+                    <li>COMPUTER SOFTWARE</li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="container nav-container">
+            <div class="logo">
+                <h3>Weasel Video Hub</h3>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="#movie-hub"><i class="fas fa-film"></i> Movies</a></li>
+                <li><a href="#music"><i class="fas fa-music"></i> Music</a></li>
+                <li><a href="#services"><i class="fas fa-tools"></i> Services</a></li>
+                <li><a href="#contact"><i class="fas fa-phone-alt"></i> Contact</a></li>
+                <li><a href="#admin"><i class="fas fa-user-cog"></i> Admin</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container">
+        <div class="main-content">
+            <!-- Left Column -->
+            <div class="left-column">
+                <!-- Movie Hub -->
+                <section class="section" id="movie-hub">
+                    <h2 class="section-title">Movie Hub</h2>
+                    <div class="movie-grid" id="movie-grid">
+                        <!-- Movie posters will be loaded here -->
+                    </div>
+                </section>
+                
+                <!-- Wifi Services -->
+                <section class="section" id="wifi">
+                    <div class="wifi-section">
+                        <div class="wifi-icon">
+                            <i class="fas fa-wifi"></i>
+                        </div>
+                        <h2>KIRYOKYA STREET WIFI</h2>
+                        <p>High-speed internet services for residents and businesses in Kiryokya area</p>
+                        <button class="btn">Subscribe Now</button>
+                    </div>
+                </section>
+            </div>
+            
+            <!-- Right Column (Login Form) -->
+            <div class="right-column">
+                <!-- User Login Form -->
+                <section class="login-form">
+                    <h2 class="section-title">User Login</h2>
+                    <form id="loginForm">
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" class="form-control" placeholder="Enter your email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="password">Password</label>
+                            <input type="password" id="password" class="form-control" placeholder="Enter your password" required>
+                        </div>
+                        <div class="remember-forgot">
+                            <div>
+                                <input type="checkbox" id="remember">
+                                <label for="remember">Remember me</label>
+                            </div>
+                            <a href="#" id="forgotPassword">Forgot Password?</a>
+                        </div>
+                        <button type="submit" class="btn">Login</button>
+                    </form>
+                    
+                    <div class="social-media">
+                        <a href="https://tiktok.com/@andynation256" target="_blank" class="social-icon">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+                        <a href="mailto:andrewmwanje18@gmail.com" class="social-icon">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                    
+                    <div class="contact-info">
+                        <p><i class="fas fa-phone-alt"></i> 0785191269 / 0703508396</p>
+                        <p><i class="fas fa-map-marker-alt"></i> KIRYOKYA KALANGALO BULERA</p>
+                    </div>
+                </section>
+                
+                <!-- Admin Section -->
+                <section class="section admin-section" id="admin">
+                    <h2 class="section-title">Admin Panel</h2>
+                    <div class="admin-login">
+                        <div class="form-group">
+                            <label for="admin-username">Admin Username</label>
+                            <input type="text" id="admin-username" class="form-control" placeholder="Enter admin username" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="admin-password">Admin Password</label>
+                            <input type="password" id="admin-password" class="form-control" placeholder="Enter admin password" required>
+                        </div>
+                        <button id="adminLoginBtn" class="btn">Admin Login</button>
+                    </div>
+                    
+                    <div class="admin-controls" id="adminControls" style="display: none;">
+                        <button class="admin-btn"><i class="fas fa-upload"></i> Upload Movies</button>
+                        <button class="admin-btn"><i class="fas fa-upload"></i> Upload Music</button>
+                        <button class="admin-btn"><i class="fas fa-upload"></i> Upload Posters</button>
+                        <button class="admin-btn"><i class="fas fa-cog"></i> Manage Content</button>
+                        <button id="logoutAdminBtn" class="admin-btn"><i class="fas fa-sign-out-alt"></i> Logout</button>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>About Us</h3>
+                    <p>Weasel Video Library & Electricals is your one-stop shop for entertainment and tech services. We offer a wide range of movies, music, phones, accessories, and computer services.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#movie-hub">Movies</a></li>
+                        <li><a href="#music">Music</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#admin">Admin</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> KIRYOKYA KALANGALO BULERA</p>
+                    <p><i class="fas fa-phone-alt"></i> 0785191269 / 0703508396</p>
+                    <p><i class="fas fa-envelope"></i> andrewmwanje18@gmail.com</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; <span id="currentYear"></span> Weasel Video Library & Electricals. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
